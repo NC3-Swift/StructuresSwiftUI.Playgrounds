@@ -7,7 +7,8 @@ Every app works with **data**: information about its little world.
  - 🛒 A shopping app: products, carts, customers, orders
  - 🎧 A music app: tracks, artists, albums, playlists
  - 🎨 A drawing app: pens, brushes, a canvas, shapes
-
+ */
+/*:
  - Note: The kinds of data an app works with are called its **model** (or **data model**). Each app has its own.
 
  ### In this playground you’ll:

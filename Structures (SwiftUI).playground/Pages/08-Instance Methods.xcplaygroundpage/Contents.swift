@@ -41,17 +41,25 @@ PlaygroundPage.current.setLiveView(
  - Experiment: On a new line, type `rectangle.` and look at autocompletion. There’s `isBiggerThan`! 🔍
 
  - callout(Exercise ✍️): Simplify `isBiggerThan`:
-   1. Add a computed property named `area` to `Rectangle`.
-   2. Use `area` inside `isBiggerThan()`. 💡 `rectangle.area` is the other one’s area.
+ */
+/*:
+ 1. Add a computed property named `area` to `Rectangle`.
+ 2. Use `area` inside `isBiggerThan()`. 💡 `rectangle.area` is the other one’s area.
+ */
+/*:
+ - Note: Refactor > Rename doesn’t work in this playground. Rename each use manually here; Refactor > Rename is available in Xcode projects.
 
  ---
  ### 🎵 Back to songs
  - callout(Exercise ✍️): Add an `isLongerThan` method to `Song`.
-   1. 📋 Paste your computed properties from page 6 as a start.
-   2. ✍️ Add the new method: `func isLongerThan(_ song: Song) -> Bool`
-   3. 🔁 Use a loop to find the longest song in `songs`, and print it.
-   4. 🏆 Delete the `/*` and `*/` lines at the bottom to crown the winner!
-
+ */
+/*:
+ 1. 📋 Paste your computed properties from page 6 as a start.
+ 2. ✍️ Add the new method: `func isLongerThan(_ song: Song) -> Bool`
+ 3. 🔁 Use a loop to find the longest song in `songs`, and print it.
+ 4. 🏆 Delete the opening and closing block comment marker lines at the bottom to crown the winner!
+ */
+/*:
  - callout(Tip 💡): Make `var longestSong = songs[0]`. Then check every song: is it longer than `longestSong`? If so, it’s the new `longestSong`.
  */
 struct Song {

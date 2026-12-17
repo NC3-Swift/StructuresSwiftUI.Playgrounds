@@ -8,11 +8,14 @@ Do the same job two ways and feel the difference. 💪
 
  ### Round 1: 🗂 Parallel arrays
  - callout(Exercise ✍️): Finish `songInformation`.
-   1. Add parameters inside the `( )`: `title: String, artist: String, duration: Int`
-   2. Change `return "❓ Not written yet"` to return a description, like\
-   `"Maybe" by Brenda and the Del-chords, duration 200 seconds`
-   3. Delete the `/*` and `*/` lines around the loop.
-
+ */
+/*:
+ 1. Add parameters inside the `( )`: `title: String, artist: String, duration: Int`
+ 2. Change `return "❓ Not written yet"` to return a description, like\
+ `"Maybe" by Brenda and the Del-chords, duration 200 seconds`
+ 3. Delete the opening and closing block comment marker lines around the loop.
+ */
+/*:
  - callout(Tip 💡): `\"` puts a quote mark inside a string. `show()` works like `print()`, and also puts the line on the live view. 📻
  */
 let songTitles = ["Ooh yeah", "Maybe", "No, no, no", "Makin' up your mind"]
@@ -50,9 +53,11 @@ struct Song {
 }
 /*:
  - callout(Exercise ✍️): Do the same job with `Song`:
-   1. 📚 Make an array of `Song` instances (all four songs)
-   2. ✍️ Declare `songInformation` with **one** parameter: a `Song`
-   3. 🔁 Write a `for`...`in` loop that calls `show()` for each song
+ */
+/*:
+ 1. 📚 Make an array of `Song` instances (all four songs)
+ 2. ✍️ Declare `songInformation` with **one** parameter: a `Song`
+ 3. 🔁 Write a `for`...`in` loop that calls `show()` for each song
  */
 /* Create the array of songs here */
 
