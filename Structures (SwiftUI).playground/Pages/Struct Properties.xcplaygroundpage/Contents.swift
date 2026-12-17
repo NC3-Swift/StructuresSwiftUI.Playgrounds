@@ -34,7 +34,8 @@ PlaygroundPage.current.setLiveView(
 
  - 🐱 “A cat has four legs, whiskers, and a tail” is a **description**. You can’t pet it.
  - 😺 An actual cat? You *can* pet it (if it’s in the right mood).
-
+ */
+/*:
  - Experiment: Uncomment the line below (delete the `//`) and look at the error.
 
  - callout(Error? 🛑): *Instance member 'title' cannot be used on type 'Song'* means you asked the blueprint for a value. Ask an instance instead: `song.title`.

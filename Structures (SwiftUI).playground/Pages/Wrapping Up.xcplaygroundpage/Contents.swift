@@ -13,7 +13,8 @@
  - 🧮 Work out values with **computed properties**
  - 🎁 Pass your types into functions
  - 🛠 Add **methods** that belong to the type
-
+ */
+/*:
  - Note: Structs are a key tool for **data abstraction**. When you use a `Song`, you think “a song,” not “two strings and an integer.” The details stay tucked inside. 🧩
 
  - callout(Tip 💡): You’ll use structs in nearly all the code you write. Every SwiftUI view is one!

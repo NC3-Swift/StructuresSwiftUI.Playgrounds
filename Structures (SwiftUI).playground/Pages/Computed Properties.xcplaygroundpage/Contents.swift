@@ -36,7 +36,8 @@ PlaygroundPage.current.setLiveView(
  - 🏷 Then a name and a type annotation.
  - 📦 Then code in `{ }` that **returns** a value of that type.
  - 🎯 Inside the struct, use `duration` with no dot.
-
+ */
+/*:
  - Note: You’ve used one already! An array’s `count` is a computed property.
 
  - Experiment: Change the `duration` to `440`. Watch the timer change. ⏱
@@ -45,7 +46,7 @@ PlaygroundPage.current.setLiveView(
  For the song above, it’s `"No, no, no by Fizz"`.
 
  - callout(Exercise ✍️): Rebuild the song information function from page 4 as a computed property named `information`. It can use your other computed properties!\
- Then delete the `/*` and `*/` lines below. 🎉
+ Then delete the opening and closing block comment marker lines below. 🎉
  */
 /*
 PlaygroundPage.current.setLiveView(

@@ -7,7 +7,8 @@ Think of a real-world thing. A 👟 `TrainingShoe` might have:
  - 📏 a `size` that’s an `Int`
  - 🏷 a `brandName` that’s a `String`
  - 📅 a `releaseDate` that’s a `Date`
-
+ */
+/*:
  - callout(Exercise ✍️): **Step 1: Describe it.** 🗒\
  Pick another real-world object. In a comment, list its properties and some actions it can do, in plain English.
  */
@@ -16,10 +17,13 @@ Think of a real-world thing. A 👟 `TrainingShoe` might have:
 /*:
  - callout(Exercise ✍️): **Step 2: Build it.** 🧱\
  Write a `struct` with your properties and methods.
-   - 🔒 Mark each property `let` or `var`: is it allowed to change?
-   - 💬 Not sure how to write a method’s body? Describe it in a comment.
-   - 🧸 A property with a custom type? Make an empty **placeholder** type, like `Shoelaces` in the example below.
-
+ */
+/*:
+ - 🔒 Mark each property `let` or `var`: is it allowed to change?
+ - 💬 Not sure how to write a method’s body? Describe it in a comment.
+ - 🧸 A property with a custom type? Make an empty **placeholder** type, like `Shoelaces` in the example below.
+ */
+/*:
  - callout(Error? 🛑): *Cannot assign to property: 'self' is immutable* means a method is trying to change a property. Structs have special rules for that. Add `mutating`: `mutating func myMethodThatChangesAProperty()`
  */
 // Add your own struct here:
